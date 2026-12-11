@@ -1,0 +1,25 @@
+Let's go with 9 gods, because I like threes
+Each contains multiple increasingly-specific "aspects" e.g. all the Death-related facets are *some* kind of bird, but specific sub-domains are associated with specific Death-related bits.
+- law/order and eusocial insects
+- creation/art and silk-making insects
+    - Practical craft is spiders
+    - Art is moths
+- study/contemplation and reptiles
+- secrets and flowers
+- death and birds
+    - (mostly) grounded birds (The Killing Department)
+        - ostrich-alikes
+        - Feathered dinosars
+        - Fowl (peafowl included, geese not)
+    - Aquatic birds (The History and Memory Department)
+        - penguins
+        - divers (incl geese)
+        - waders
+    - Aerial birds (The Mortal Affairs Department)
+        - Raptors (Hawks, Vultures) (judging mortals upon arrival)
+        - mid-sized feral things (bringing mortals out of the material)
+            - Parrots (unknowing death)
+            - Crows (violent death)
+            - Doves (peaceful death)
+        - little, flitting things (managing mortal souls within the afterlife)
+- 

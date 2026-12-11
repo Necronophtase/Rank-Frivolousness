@@ -1,0 +1,76 @@
+CC|Cielcanast
+PW|Pilgrim's Way
+Me|Menagerie
+JT|Jekyla's Tower|Owned
+RF|Royal Forest|Forest
+LH|LenHold
+GR|Gold Road
+SW|ShanWatch
+MB|Myrmidon Bridge
+PV|PlainView
+NC|Naril Cathedral
+AT|AnnasTir
+RR|Royal Road
+Co|Common Wood|Forest
+T3|Trident Fork
+CF|CrossField
+LW|LothWatch
+JN|JiangNan
+AS|AshStone Hills
+CW|Crown Way
+AR|Aivery Ruins
+WR|West River
+Ox|Oxcross Field
+MT|Mourning Tree|Forest
+RL|Ruins of RavensLoft|Forest
+Ro|Robert's Rest
+BV|BarossVin|Forest
+TV|Truffle Valley|Forest
+BF|BondForest|Forest
+Wa|WallRoad
+WG|WestGate
+TG|Timor's Gift
+Ga|Gardia Foothills
+KT|KurulTai
+GH|GreenHaven
+NE|Naril Estuary
+GC|Gem Coast|Forest
+SC|SouthCross
+BW|Black Woods|Forest
+FT|Falk Tower|Tower
+BP|Bank Paddy
+CG|CrownGard
+RH|Richardar
+HM|Hills of Misery|Tower
+BG|BridgeGate
+NB|NarBonne|Forest
+LG|Lemon Grove|Forest
+AC|AnCiel|Tower
+PR|Pilgrim's Rest
+GS|GoldStrand
+WW|WestWeald|Forest
+NR|NatRush
+Ab|Albinstir
+SH|Silver Hills
+Fr|Friertarn
+Se|Seacove Coast
+EH|East Helm
+KE|KnobEnd
+Wl|Wilsharbor
+ER|Emerald Road
+LC|Lake Country
+WH|Windswept Hills
+TF|Tower of Fire|Tower
+GF|Golden Fields
+AG|Ash Garden
+LD|LeannDar|Forest
+Wy|Wyvernroost
+Tr|Tranquil Forest|Forest
+LF|Lone Fort
+DG|Dead Gate|Forest
+EW|EastWeald|Forest
+FM|Fort Mjolnir
+HL|Gates of Holy Land
+Ra|Radiant's Rest
+FW|FireWatch
+⚓|Ocean|Owned

@@ -1,0 +1,134 @@
+Ichos will be going Sound/Mirror(/something nasty - Poison?) (choir of spies)
+Ichos L41:
+- [Identify]: Hyaso insisted this was nessecary
+- [Training]: An Xp buff, contingent on learning from Hyaso. This includes boosting Bond spillover Xp from her, but not from Orasi.
+- [Bond between Hyaso, Ichos, and Orasi]: intelligence, languages, planning, deliberation
+- [Flying]
+- [Linguistic Recall]: Boosted learning rate and recall for languages. He had this one before the Bond, and it's a little redundant, but he kept it to try and learn other languages (Hyaso only knows two)
+- [Creative]
+- [Beautiful]: Ichos' idea of beauty is well-kept, distinguished, and not too large. his feathers have nice clear color (shade, really) differentiations. 
+- [Stubborn Perseverance]: leftover Skill from his fight with his own health 
+[Mellifluous Musician - Sound] // Ichos' favorite thing to do with this Class is sing rounds with himself using [Mock] to echo his own song
+- [Sound Affinity]
+- [Musical Memory]: Improved memory for songs and music; boost stacks with existing memory. Ichos still has the memory of a songbird, even if he's capable of communicating and understanding like a person. He composes songs containing things he wants to remember as mnemonics because his brain is wired to remember songs.
+- [Composition]: Invent and refine original music
+- [Mock]: replicate a sound you've heard before perfectly. The sound still comes from your mouth, but it doesn't depend on your Syrinx. 
+- [Hearing]: Keener hearing
+- [Listen]: more ability to select out meaningful parts of things you hear
+- [Melodious]: better vocal control and broader range
+- [Volume]: There's only so loud you can sing with a body so small. Use this Skill to break those bounds and serenade the whole town!
+
+------------------------
+Ichos spends the time after his awakening tidying up his Skill lists, planning for the future, and learning from Hyaso about the world. The list above is his first-blush at grabbing relevant and non-redundant Skills. He's gaining Xp from his and Orasi's exploits, but *also* from Hyaso's learning (She's double-Apprentice while the twins get their wings under them); and Hyaso's XP is multiplied by her [Curiosity] and his own [Training]. He levels extremely quickly, but his own deliberation (from Bond) and her advice keeps him from classing up until he's sure of his path. 
+
+Ichos L100/10:
+- [Identify]
+- [Training]
+- [Bond between Hyaso, Ichos, and Orasi]: intelligence, languages, planning, deliberation
+- [Flying]
+- [Creative]
+- [Beautiful]
+- [Polyglot]: Learn languages faster the more different languages you already know. //Synergises well with [Bond] preserving linguistic abilities
+- [Panache]: knock their socks off. improved presentation.
+[Mellifluous Musician - Sound]
+- [Sound Affinity]
+- [Musical Memory] //He really needs to keep this because it's where all his FactsTM are stored
+- [Mock]
+- [Harmonious Melody]: Evolution of [Melodious]; assists specifically with harmonizing
+- [Composition]
+- [Keen-Eared]: Merger of [Listen] and [Hearing]; improved raw sense of hearing plus improved ability to parse it.
+- [Volume]
+- [Ventriloquism]: displace sounds you make from your body, range improves with level.
+[Fledgeling Songbird - Sound] //universal starter class for songbirds
+--Skills Locked--
+
+------------------------
+Ichos wants a Mirror class for his second so he can genuinely be a whole flock/choir. Unfortunately self-dupe isn't something he can get right off the bat; his closest option is a Light [Mage] class focused on dazzling displays, that he intends to try and force in the right direction from 10 to 40. 
+
+Ichos L130/11:
+- [Identify]
+- [Training]
+- [Bond between Hyaso, Ichos, and Orasi]: intelligence, languages, planning, deliberation
+- [Flying]
+- [Creative]
+- [Polyglot]: Learn languages faster the more different languages you already know. //Synergises well with [Bond] preserving linguistic abilities
+- []x2
+[Mellifluous Musician - Sound]
+- [Sound Affinity]
+- [Musical Memory] //He really needs to keep this because it's where all his FactsTM are stored
+- [Mock]
+- [Harmonious Melody]
+- [Composition]
+- [Keen-Eared]: Merger of [Listen] and [Hearing]; improved raw sense of hearing plus improved ability to parse it.
+- [Volume]
+- [Ventriloquism]: displace sounds you make from your body, range improves with level.
+[Dazzling Star - Light]
+- [Light Affinity]
+- [Light Resistance]: Pretty much just "don't blind/dazzle yourself"; on the short list to drop
+- [Light Conjuration]
+- [Light Manipulation]
+- [Razzle-Dazzle]: Toggleable passive to shine lights from your feathers. Grants [Panache] benefits while shining 
+- [Beautiful]: stolen by class
+- []x2
+
+---------------------------
+He's working quite specifically towards the self-duplication class evo; [Dazzling Star] isn't at all what he wants to be doing, but as a [Mage] class it's versatile enough to massage some appropriate Skills from. He's using [Manipulation] to make vague blobs of light that he [Ventriloquism]s his voice to while activating [Razzle-Dazzle]; this gains him [Second Star], which he keeps using this way. He also picks up the metaskill [Range] to counter some of his terribly poor Magic Power so he can spread this charade out over a less-small area. 
+
+Ichos L145/40:
+- [Identify]
+- [Training]
+- [Bond between Hyaso, Ichos, and Orasi]: intelligence, languages, planning, deliberation
+- [Flying]
+- [Creative]
+- [Polyglot]
+- [Thought-Flock]: A less-controlled version of [Multitasking] or [Parallel Thoughts]. Nessecary for trying to sing several songs and also cast abilities in multiple places.
+- [Range]: Your Skills have increased range
+[Mellifluous Musician - Sound]
+- [Sound Affinity]
+- [Musical Memory]
+- [Mock]
+- [Harmonious Melody]
+- [Composition]
+- [Keen-Eared]
+- [Volume]
+- [Ventriloquism]
+[Dazzling Star - Light]
+- [Light Affinity]
+- [Light Conjuration]
+- [Light Manipulation]
+- [Razzle-Dazzle]
+- [Beautiful]
+- [Second Star]: create a ball of light roughly your own size and shape, and move it around.
+- [Shifting Suit]: modify the patterns of [Razzle-Dazzle]: from a crown, to wings, to any other pattern.
+- [The Next Show]: improved Mana Regen in light 
+
+------------------------
+On this class-up he gets 
+
+Ichos L162/41:
+- [Identify]
+- [Training]
+- [Bond between Hyaso, Ichos, and Orasi]: intelligence, languages, planning, deliberation
+- [Flying]
+- [Creative]
+- [Polyglot]
+- [Thought-Flock]
+- [Range]
+[Mellifluous Musician - Sound]
+- [Sound Affinity]
+- [Musical Memory]
+- [Mock]
+- [Harmonious Melody]
+- [Composition]
+- [Keen-Eared]
+- [Volume]
+- [Ventriloquism]
+[Brilliant Beacon - Light]
+- [Light Affinity]
+- [Light Conjuration]
+- [Light Manipulation]
+- [Shine]: Evolved from [Razzle-Dazzle]; loses the panache effect but folded in the effects of [Shifting Suit]
+- [Shining Surrogate]: Evolved from [Second Star]; the light is now explicitly shaped like the light from [Shine] and moves more naturally
+- [Glorious]: improved mana regeneration in bright lights
+- [Beautiful]
+- []

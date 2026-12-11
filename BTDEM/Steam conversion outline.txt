@@ -1,0 +1,26 @@
+General:
+- [Identify]
+- [Combat Reflexes]: very important for being able to spot-harvest incoming energy-based attacks (bullets, lasers, fireballs etc)
+- [Programmed Casting]: Unlike [trigger], this doesn't surpass the Power limit. Allows detailed conditions to be set for the casting and output of Skills based on your surroundings. These programs may be quite complex, with many interlocking steps and conditional branches.
+- [Math]: Turns out thermodynamics requires so. much. math.
+- []x4
+
+[Equivalent Exchange - Steam] // note: if you can merge these Skills together you can pull some other cool stuff like an exergetic sense.
+- [Steam Affinity]
+- [Raw Potential]: a "bank" you can convert work into and back out of; this bank leaks a percentage of its stored work every second. Work leaks as heat from your skin, careful not to cook yourself. Leak rate decreases with level. (~1/cbrt(LVL) per sec) 
+- [Thermal Harvest]: Facilitate the exchange of heat between objects or areas; as heat flows from hot to cold it performs work. Your Skills can make use of this work; if you don't direct it to a Skill it is simply never harvested and the heat flow is complete. Increased capture efficiency per level (asymptotically approaches Carnot efficiency).
+- [Kinetic Harvest]: Facilitate the eqalization of momentum between masses (effectively a perfectly inelastic collision at a distance); harvest the lost kinetic energy as work. If you don't select a Skill to make use of this work it is wasted as heat in the participating masses. Harvest efficiency and maxmimum mass increases with level. (sidenote, this Skill is a good way to arrest your own motion without stresses; i.e. safe landings)
+- [Luminous Harvest]: Pull the available work from the light that crosses an area; the remaining unusable energy is lost as isotropic blackbody radiation. Additional details once I understand the exergy of light better.
+- [Thermal Use]: Expend work from another Skill to create heat or move it around against the conduction gradient.
+- [Kinetic Use]: Expend work from another Skill to exert a balanced force between two objects. (The force is balanced, so momentum is conserved, and the Work used is proportional to the delta KE, so hovering is free)
+- [Luminous Use]: Expend work from another Skill to generate light of whatever spectrum you desire.
+
+[Connoisseur of Breath - Wind]
+- [Wind Affinity]
+- [Wind Conjuration]: Specifically, this conjures *air*. Conjuring *wind* is the moving of air, covered by *manipulation*.
+- [Wind Manipulation]: Push air around.
+- [All the Colors of the Wind]: Allows you to choose a specific form of "Wind" (air) to align the class with, similar to [Flame Selection]. Choose from any form of Wind you have encoutered.
+- [Honed Palate]: A fine comprehension of the air around you: temperature, pressure, composition, particulate density, and that ineffable sense of quality and origin. Includes magical properties and scent.
+- [Discerning Tastes]: Reject that with does not meet your standards. Prevents harmful elements in the air from making contact with you, be they gaseous poisons, harmful particulate, or airborn pestilences.
+- [Epicurean]: The simple pleasure of a deep breath, unhindered by the concerns of the world. Regulates the temperature, pressure, and oxygen content of your airways.
+- [A Selective Touch]: Treat different components of the air around you differently for the purposes of [Wind Manipulation]. (Perhaps you wish to draw all the water vapor or argon in the room into a ball.)

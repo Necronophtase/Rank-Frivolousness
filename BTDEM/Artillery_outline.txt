@@ -1,0 +1,17 @@
+//Overall Goal: 
+Gravity [Warrior] in class 1,
+- passive that increases mass of self
+- aura that reduces mass of nearby objects
+- aura that negates gravity (much larger than mass-tweak) (doubles as flight and Warrior defense a la Grease mage) (eventually this includes chaotically redirecting gravity)
+- Telekinesis, because why would you ever not
+- Armor Skill
+Metal [Mage] in class 2, 
+- Throw things
+- boosts to throwing things
+- - improved Magic Power for launcher Skill
+- Conjure things to throw
+Void [Mage] in class 3 (shhh don't tell anyone, just say it's a canceler spellblade)
+- Vacuum creation for reducing air resistance
+- deletion shields
+- some area cancelling
+- actually not an [Imbue] skill - rather just blow things up (using the kinetic strikes)

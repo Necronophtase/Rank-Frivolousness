@@ -1,0 +1,29 @@
+## Myth origin:
+> The myth of the *outsider* originates with the tale of NAME, a guy who would beg a family for hospitality and then rob them blind and disappear in the night. Hospitality was a Big Deal in the Low Kingdoms in the past, so refusing to board someone for a night was a terrible thing - and guest rights were commensurately  important, so betraying your host like this was even worse. At first NAME did it out of desperation (to pay off a loan or buy a rare tonic or buy his sister back from the Free Cities depending on the telling). Then, he did it out of convenience, becuase it made for faster travel than having to work for everything on hos way to (destination depends on the telling, to spend what he had hoarded). Then he made it there, and his wealth was not enough (The creditor raised the rates, he was robbed, his sister had died, the tonic was a scam). He leaves and robs a house out of sheer habit, and sees how the owners are distraught over losing "so much less than he". The next night he doesn't just rob his hosts, he breaks their (single, very expensive) window. The next night he burns down their barn. The third night of his descent, he kills the owners and finds that it soothes him. He wanders the Low Kingdoms repeating his serial-killer shtick even to this day, so if you see a disgruntled man with bloody fingernails asking for a place to see, take heed. This myth is a lot less popular now than it used to be, but it has left its mark on the zeitgiest. 
+
+### First variation:
+> The *outsider* is a popular antagonist in cautionary tales and "child-sees-what-adults-miss" tales. The *outsider* is a wanderer from nebuously far away (sometimes concretely far away if the tale-spinner has a grudge) with subtly unsettling patterns to their appearance or mannerisms. Always speaking in even-numbered sentences or rhymes, too many teeth, shadow winks at the protagonist, blowing all their money on strange purchases, all kinds of things. They appeal to the charity of the villagers, usually to fix a problem they have. When a villager agrees to help, the *outsider* betrays them in some greivous fashion. In cautionary tales, the *outsider* usually has some kind of hole or holes in their appeal, and they will be rejected by several villagers who spot these holes before they find one who fall for it. In "child-sees" tales, their appeal is usually much more ironclad, and the victim is saved by (or damned by ignoring) a child who has spotted the more unnatural tells they sport. 
+
+#### Example:
+> A man walked into the village on Market Day, with odd clothes and a heavy purse. Everyone he spoke to could tell he was ravenously hungry. From the swineherd, he bought a whole ham, and took it from the market. He returned a half-hour later, empty-handed and starving, and bought ten pounds of hard travel bread from the baker. He left and returned half an hour later, still hungry, and bought a whole wheel of cheese from the cheesemaker. In this manner he plied the market for hours, until his purse was empty and the sun was setting, and he had bought a meal from every person in the market. 
+>
+> Seeing the setting sun and his empty purse, he approached the swineherd and begged, "Kind sir, I have no money and no place to hide from the cold night sky. Could you spare me a corner to sleep in?"
+>
+> "You had plenty of money when you bought that ham from me today," replied the swineherd, "and I'm not keen to keep liars under my roof. Get on with you!" 
+>
+> So he approached the miller and asked, "Could you spare a roof for a customer, just for tonight?"
+>
+> "But of course," replied the miller. "I'll even give you a discount, on account of your custom."
+>
+> "But I have nothing to pay you with," said he. "Is there no way I could make it up to you?"
+>
+> "I suppose you could give me back the bread you bought," allowed the miller. "It was a great deal of product, worth a pretty penny."
+> 
+> "But I have eaten it all," said he. "I cannot return it!" And the miller shunned him and turned away. 
+>
+> So he approached the cheesemaker, who was a charitable soul. And when he made his plea, the cheesemaker replied, "My home is full, but my barn loft is empty and warm. You may abide there tonight, if only you help milk the cows in the morning." And the man was grateful, and went away with the cheesemaker for the night. 
+>
+> Come morning, the man presented the cheesemaker with a bucket of milk. When the cheesemaker offered him breakfast, the man claimed to be full already and began to walk down the road out of town. After breakfast, the cheesemaker visited the barn, only to find that instead of milk-cows all that was there was gnawed-clean bones. Even the marrow had been sucked free of the bones, and the skin and hooves were nowhere to be seen. Distraught, the cheesemaker rode down the road after the *outsider*, but he was nowhere to be found. 
+
+### Second Variation:
+> Stories that involve marital troubles and infidelity usually portray the issues as stemming from a wanderer who has freshly come to town and seduced the spouse. It's common to place the blame and consequences on the newcomer and treat the spouse as less culpable to a varying degree. While these myths vary in the telling and don't have a "canonical form", most storytellers who have cause to elaborate on the cuckold will portray them as *outsiders*, complete with the slightly-off tells. This arc is most common as a secondary thread in another story - there aren't many tales that are *about* cheating, but there are a great many where "someone cheated" is a throwaway cause for some other, more pivotal event - it's the reason the baron sends for the hero, it's the reason the knight is wandering, et cetera. And so, by number an enormous fraction of the stories in the Low Kingdoms have an *outsider* invisibly off in a tertiary positon, never named but subtly present.

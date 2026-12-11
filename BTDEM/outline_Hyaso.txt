@@ -1,0 +1,392 @@
+Big picture: Hyaso is born in the Age of Ashes and comes of age at the dawn of the Age of Patchwork. Her personal "patch" is a small city (two or three cities? It's collectively called Kilida/Keeleeda) of primarily Orc and Naga, with an agressive group of Harpies nearby. The city has a standing military, some regen-focused Healers with them, and some disease-focused Healers among the populance. The city needs to get hit by multiple plagues and a little martial turmoil; the adjacent force of Harpies is taking advantage of the plagues and assassinating key figures, starting Hyaso's achievement collection for El-Ahrairah. She survives the first one by sheer dint of the Faceless Wanderer being nearby, and then starts taking General Skills around surviving; this should be in the 180 range on Dark class. *Someone* hates Miasma/Spore Classers, whether that's her original state in response to the plagues or the Harpies after a conquest. I think her patch conquers the Harpies and these plagues and assassinations are them making their displeasure known. 
+
+The tri-city polity is named something generic like "the Alliance", the three cities are Kilida (where Hyaso lives; very forested), Tidebreak (on the coast, has a trading realtionship with the Mer), and 
+
+Pre-unlock: Named Hyaso Trovati ("Foundling"). Orphan, subject to biomancy at age of 6 by the faceless wanderer along with her entire orpahange. Most of the alterations made to them were mental, sometimes with accompanyiong sensory or physical tweaks. The Wanderer stuck around as the significant other of the headmistress, constantly present and helping with the children (observing them). Almost half the children were too mentally damamged to remain high-functioning, maybe a third seemed to show no large changes from species norm, and the remaining 1/6th developed very noticeable but mostly benign character shifts. Hyaso's results were a near-pathological calmness and exteremely high degrees of patience and forethought - on balance, this is great for planning and ordinary life, but it's a serious issue when pushed to make snap decisions. She's got a bias towards inaction or towards preexisting plans that doesn't mesh well with shifting circumsances. She's also ~~nosy~~incessantly curious, but that's a preexisting character trait, not a biomancy effect.
+
+Orphanage (doesn't have a name, it's just "the orphanage") is run by a kindly Naga woman named Shesheth, or "Aunty Shesh" to the kids. The wanderer comes to it first at night, descending from the sky and shapeshifting in the street in front of it - from large bird to equally-large flexible tetrapodal *thing*.
+
+L10:
+- [Quiet]: Mum's the word and soft's the step. Keep quiet.
+- [Secrets]: Are yours to find and yours to keep.
+- [Curiosity]: Leave no stone unturned. Xp boost.
+- [Study]: Diligence, memorization, and even understanding.
+- [Diagnosis]: All manner of things can afflict people. You have to know the problem to find the solution.
+- [Sanitize]: The best way to cure infection is to prevent it.
+- [First Aid]: Render assistance to those freshly injured.
+- [Nursing]: Attend to the needs of the sick before a true Elaine makes them well.
+[Child of Pallos - Wood] --Class Skills Locked--
+--------------------------------
+Immediately hits 8 on unlock; holds off on classing until she's gotten and maxed Healer-related Skills. (Decided on Healer at age 7.) Gets "experimental subject" Class offered during initial classup (keystone Skill is "suppress Vitality") at Yellow. Class-up space is a slightly nonsensical dreamscape mishmash of places, full of busy gossipy people. Classes are *secrets*; each presents in a way befitting it. Experimental Subject presents as a person hidden in the depths of a mad laboratory; the achievements Hyaso has are hints to its existence, the hidden notes about it are the capabilities/stats on it, the whole scenario is the class "story". Guide can translate clues into actual facts. Other notable options are Light Healer with worse quality, street thief, conwoman, shapeshifter-aspirant, and several planner/Thinker classes including generic Student. Notable "nearly complete" classes are Poisoner and Potioneer.
+
+L11:
+- [Quiet]
+- [Secrets]
+- [Curiosity]
+- []x5
+[Dark Healer Aspirant - Dark] 
+- [Dark Affinity]
+- [Tender Care]: merged from [First Aid] and [Nursing]
+- [Study]
+- [Diagnosis]
+- [Sanitize]: Now with Dark magic! Enough Dark to destroy microorganisms and trace contaminants, but not enough to structurally compromise most objects. Increased discernment with level. Not recommended for use on low-Vitality patients; this is basically rinsing something with concentrated bleach.
+- []x3
+
+-------------------------------
+Orphanage is fairly well-off due to having its own pet Classer (faceless), arranges basic career activities for the kids; tradition in this nation is an *actual* apprenticeship for L32-L128 with the 8-32 period being more of an audition period. Hyaso has a healer-aspirant class, and as such *has* to find a Healer to take her; she profiles multiple places (hospital, some folk Healers/midwives, army), picks three to seriously approach, and crafts herself to appeal to each. She gets the ear of one of the military healers, drops [Master Seeker] for an Oath skill and classes up after being accepted. She's preparing for all kinds of Dark healers, from surgeon to pathologist, at this point. I think she'd prefer surgeon at this point, but she knows the master she has chosen specifically wants a plague healer. She tries to take [Elaine's Oath] and finds that she absolutely cannot make it stick, even in her head. 
+
+L40:
+- [Assess]: The universal Skill. Determine class tag and level, and nothing else.
+- [Quiet]
+- [Secrets]
+- [Curiosity]
+- [Lying]: Better they hear what they need than what you know.
+- [Observant]: Never miss a beat. Everything around you is important; take it *all* in.
+- [Synthesize]: From the little clues, build a greater picture.
+- [Master Seeker]: The hunt for an apprenticeship is difficult and crucially important. Gauge prospective masters, determine the best approach, and present yourself well.
+[Dark Healer Aspirant - Dark]
+- [Dark Affinity]
+- [Tender Care]: Care for the wounded, the sick, and the infirm. From dressing wounds to food rotations to bedside manner, this Skill will help you keep patients intact, alive, and comfortable. 
+- [Study]
+- [Diagnosis]
+- [Sanitize]
+- [Healer's Hygeine]: Passively applies Sanitize to anything you wear, exhale, or otherwise excrete. *(note: puts serious wear on fabric)*
+- [Destroy Parasites]: From ticks to lice to worms to malaria, you can focus the Dark tightly enough to kill multicellular parasites without harming the host.
+- [Surgeon's Scalpel]: Use as a buff to a real scalpel, because you are nowhere near strong enough to actually cut people with Dark. Lost in the class-up; Plague Healers are not Surgeons.
+
+-------------------------------
+Main-line classes are surgeon, poison-healer, or plague-healer, with all three having a passive/cerebral option with high quality and an active/hands-on option with lower quality and worse prospects (not seriously considered). Side-grade classes involve a weak Potioneer class (deferred to class 2), a really good Poisoner class (upper Orange), a Wind class dedicated to eavesdropping, a Wood secretary/organizer class, and a Water detective class.
+
+L41:
+- [Secrets]
+- [Curiosity]
+- [Lying]
+- ~~[Master Seeker]~~ Dropped immediately before classing up
+- [Conform]: Skill for picking up on the manners of the world around you; helps you learn the actions that fit you into any role expected of you //She doesn't indend to keep this for long, but it *is* a learning-type Skill, so there's no harm in having it for a few levels while she learns the ropes
+- []x4
+[Apprentice Plague Healer - Dark] // Class is essentially a diagnostician/pathologist, role is identifying patients' troubles and triaging/preparing them for the master.
+- [Dark Affinity]
+- [Quiet Care]: Merged from [Quiet] and [Tender Care]
+- [Medical Study]: Evolved from [Study]
+- [Sanitary Aura]: merged from [Sanitize] and [Healer's Hygeine]
+- [Apprentice's Insight]: Merged from [Assess], [Diagnose], [Observant], and [Synthesize]
+- [Destroy Parasites]: Now includes monocellular eukaryotes!
+- [Purge Bacteria]: Finally, the ability to directly address infections (Unless they're viral). Targets bacteria by species; be careful not to "cure" a patient of their gut flora.
+- []
+
+-------------------------------
+Her first master is a Naga Verdant healer attatched to the military, he's specced hard into regeneration and usually heals people on the back lines who are missing bits, acting as the Control healer backing up the Power healers on the front lines. He's got a secondary Metal Jack class he uses to remove shrapnel, cut free patches, and maintain equipment. Hyaso's task is to keep everything clean, triage the patients, deliver the information he doesn't want to, and handle any infections that might come along with the patient. She's half Healer-apprentice and half maid/secretary, essentially - hence [Quiet Care].
+
+L100/10:
+- [Wildlife Connection]: Helps act in a way that avoids spooking wildlife. //biased towards the kind of little wildlife that Hyaso would have seen (biurds, rats). She justifies this by thinking about the Wood class she's angling for, but realisitcally she's heavily influenced by the songbirds in the garden. 
+- [Secrets]
+- [Curiosity]
+- [Lying]
+- [Mental Manuscripts]: You could recite the things in your sleep at this point. Hold a perfect image of the Manuscripts in your mind, and automatically call up the relevant portions.
+- [Chemistry]: Reagents, vials, reaction rates, stability, pathways... the depths of the subject are boundless. Merger of several lesser domain Skills.
+- [Foraging]: Recognize the uses of growing things, and seek them out where they can be found.
+- [Gardening]: Tend to plants, cultivate them, and harvest them when appropriate.
+[Apprentice Plague Healer - Dark]
+- [Dark Affinity]
+- [Quiet Care]: Silent and unobtrusive, you have everything your patients need without even speaking. A quiet presence, always out of the way in the right place.
+- [Medical Study]: Enhanced attention, memory, and comprehension when studying medicine or learning from a superior.
+- [Sanitary Aura]: Sanitize applied in an aura to anything not Vit reinforced. Passive. Gentle and discerning enough to leave delicate substances like cloth unharmed even while ensuring they are clean and sterile.
+- [Apprentice's Insight]: Comprehend a potential patient - or anyone else - in a heartbeat. From tag and level down to dietary preferences, you can unpick the puzzle of a person to find the cracks.
+- [Destroy Parasites]
+- [Purge Bacteria]
+- [Side Effects]: When prescribing curatives, it is essential to anticipate the additional effects.
+[Beloved of Winds - Wind] --Class Skills Locked--
+
+-------------------------------
+The war is turning for the better for Hyaso's side, she's hurting for versatility with how specialized her Dark class is, and hurting for independence without a way to function independently. She knows that there's a Wood potion class waiting for her, and has been studying chemistry under her first Master and working in a garden in town in her free time. She could go Wood potions or Light regeneration to complement her specialized Plague Healer class. She picks Wood because Light Healers generally become battlefield medics and she has no intention of fighting a war. Also, Wood is more general and allows things like hormone adjustments and drugs, while also being moderately competent at brute-force mending.
+
+At classup, she does check for Light or Water options, but the work she has done laying foundations for her Wood class pays off - the Light and Water healer options do exist, the Light one seemingly primed to evolve into what her master does, and the Water one focused on the more lab-based kind of chemistry (and far behind in stats, to boot). The Wood option has slightly better stats than the light version, and also seems to have stolen a little quality from the Verdant master. The class she takes is a stronger variant of the [Potioneer] class she passed by in her initial classup - rather than the Water class that focuses on involved chemical synthesis, the Wood version is closer to an herbalist class, focusing on gathering and using ingredients. There are still strong options available for Dark and Wind classes centered on stealth and observation.
+
+L110/11: 
+- [Wildlife Connection]
+- [Secrets]
+- [Curiosity]
+- [Lying]
+- [Mental Manuscripts]
+- []x3
+[Apprentice Plague Healer - Dark]
+- [Dark Affinity]
+- [Quiet Care]
+- [Medical Study]
+- [Sanitary Aura]
+- [Apprentice's Insight]
+- [Destroy Parasites]
+- [Purge Bacteria]
+- []
+[Pharmacist Aspirant - Wood]
+- [Wood Affinity]
+- [Side Effects]: Stolen by the actual medicine class
+- [Chemistry]
+- [Eye For Ingredients]: Evolved from [Foraging] (and reset level)
+- [Gardening]
+- []x3
+
+-------------------------------
+The Wood class has been a mundane chemistry/biology/pharmacology class thus far; Hyaso could distill alcohol or steep aspirin, but not make actual *potions* thus far. She's been prescribing medicine from purchased supplies, practicing brewing all manner of concoctions, and helping out in the gardens around her neighborhood - the latter, increasingly as a passion rather than a Class-elated obligation. The gardeners are friendly, consummate gossips, and appreciative of the help; the food is great; and the actual gardening is satisfying. 
+While she's preparing for that, the mockingbird that's been nesting in her garden for a while dies, leaving behind three eggs on the cusp of hatching. Hyaso takes them in and devotes some of her time to preserving them. One never hatches, but the other two do. There's a nasty moment (week?) where one of the two looks like it's not going to make it through infancy, and Hyaso gets some solid Xp on [Apprentice's Insight] figuring out the root issue. She eventually calls in her mentor to heal the sick one, and the two unlock their Systems as they fledge. The sick one is Ichos (ICK-ose), and the healthy one is Orasi (ORA-see); they both have identical starting classes.
+
+L145/40:
+//this is where you finally start building a longer-term keeper set of general Skills. They will no longer need to set up new classes constantly. 
+- [Nurturing]: swapped out [Wildlife Connection] once Orasi and Ichos became a part of her life.
+- [Secrets]
+- [Curiosity]
+- [Lying]
+- [Mental Manuscripts]
+- [Steady Hands]: Enhances Dexterity when performing fine-motor actions with hands. //this never gets absorbed and is eventually dropped before Journeyman
+- [Anchor-cast]: Metamagic, dump mana into a Skill that you leave behind to run until it runs dry. Steep efficiency penalty and exponential mana leakage, both decreasing per level.
+- [Flower Arrangement]: Determine which flowers will best compliment each other and a recipient, and Skillfully arrange them.
+[Apprentice Plague Healer - Dark]
+- [Dark Affinity]
+- [Quiet Care]
+- [Medical Study]
+- [Sanitary Aura]
+- [Apprentice's Insight]
+- [Destroy Parasites]
+- [Purge Bacteria]
+- [Fungal Removal]: Destroy fungi that are growing within a patient
+[Pharmacist Aspirant - Wood]
+- [Wood Affinity]
+- [Chemistry]
+- [Eye For Ingredients]: Determine the quality and nature of (organic) materials WRT chemical extraction
+- [Gardening]
+- [Determine Dosage]: Judge from the nature of a chemical and the size, vitality, species etc of a patient what dose will achieve a certain effect.
+- [Estimate Effects]: Evolved from [Side Effects], now includes primary effects holistically
+- [Force Leaching]: Dissipates a single substance from a plant sample into a solvent
+- [Potion Identification]: You can't make potions yet, but you can judge their effects
+
+-------------------------------
+The class-up has a bevvy of Wood evolution options; there's 
+- A locked Sylvan option for cultivating magic woods that requires having handled one before.
+- A surprisingly good Spore Laborer for gardening, focusing on wide-scale almost farming
+- A Wood class mainline evolution; mundane "full-stack" pharmacologist from gardening to prescription
+- A Wood class that goes more into the magical/potion aspect, shedding the plant and chemistry aspects - proper "alchemist"
+- A Wood class that leans into the "magic herbalism" theme in a Sorcery way, allowing some brewing but emphasizing the acquisition of new plants and new tricks
+ - This one is what she ends up taking, and it has an almost Butterfly Mystic-esque affinity for Skill gathering (which it needs if it's going to gather Skills to infuse)
+- A Poison class that goes full into the laboratory brewing aspect of things; seems to be mostly what the Water starter was
+It addition to the upgrades, there are also assorted sidegrades; the usual Dark/Wind espionage classes, the Wood [Experimental Subject] class is still haunting her, a Poisoner assassin class that's *technically* not locked off by Oath but would be impossible to use. Notably, there's also a [Propogandist] class from her assorted interactions with gossipy gardeners - it comes in Spore ([Seeds of Deception]).
+
+L160/41:
+- [Nurturing]
+- [Secrets]
+- [Curiosity]
+- [Lying]
+- [Mental Manuscripts]
+- [Steady Hands]:
+- [Anchor-cast]:
+- [Nurturing]
+[Apprentice Plague Healer - Dark]
+- [Dark Affinity]
+- [Quiet Care]
+- [Medical Study]
+- [Sanitary Aura]
+- [Apprentice's Insight]
+- [Destroy Parasites]
+- [Purge Bacteria]
+- [Fungal Removal]: Destroy fungi that are growing within a patient
+[Apprentice Pharmacist - Wood]
+//This is where the class gets actual magical effects instead of just chemical ones - going from a "chemist" class to a genuine Wood Healer with little Mage gribbles
+//I'm going with a split-the-difference approach to potions, where there's inherent magic (or magical significance) in the ingredients, but it has to be changed with a compatible Skill.
+//Gameplay loop of "make mundane concoction" -> "Use analysis Skill" -> "get Skill to replicate effect" -> "merge replica Skill into more generic accumulative Skill"
+- [Wood Affinity]
+- [Chemistry]
+- [Alchemical Knowledge]: Merged from [Eye For Ingredients], [Determine Dosage], [Estimate Effects], and [Potion Identification]
+- [The Perfect Plant]: Merge-Evo from [Gardening] and [Flower Arrangement]
+- [Encourage Growth]: Can be applied plants to speed their maturation, and nudge it in a chosen direction.
+- [Brewing]: The Skill used to actually enchant a concoction; must be used with a matching Skill and a matching concoction
+- []x2
+-------------------------------
+[Chemistry] and [Alchemical Knowledge] are "analysis Skills" (as is [Apprentice's Insight], but that almost never matters) that she uses almost entirely in tandem to inspect concoctions and substances. When she does, her Class throws up Skills related to the effects of the concoction. Since these Skills are used nearly entirely in tandem, they eventually try to merge at a milestone level - 96=0o140. She's gaining class Xp much faster than she's gaining Skill xp and Skill mergers during this era - every time she does the "gaining new Skills" routine her Wood class levels, but the Skills themselves still have to be leveled, in a process that *also* gains class Xp. All the Skill-fuckery she's doing (and all the *time* she's spending on it) means her Wood class rapidly catches up to her Dark class and even surpasses it, reaching 128 while her Dark class is still at ~105. She holds off on the class-up until she feels that her Skills can not reasonably be improved within the bounds of her current Class - maybe this takes half a year or so? By which point she's comfortably at 128 in both classes with a hefty dose of spare XP. (5L in Dark, 30L -> 20L in Wood, adjusting for sidegrade focus shift.)
+
+During this time, the war is officially won by Hyaso's side (Kilida), and the Harpies begin to be integrated into the patch. This being the Patchwork Era, they're treated poorly. *(In a way which premits them to get Up To Their Shenanigans - maybe the rebellious elements, or the ones who had pride in their original status, are forcibly resettled? This leaves them low-key everywhere, Harpies in general are supremely mobile, they can coordinate and start plagues from many places.) There's no widespread *problems* at this point, the general populance is unaware of the coming plagues, but Hyaso (keeping an ear to the ground as always) hears that the sanitation situation in the conquered territories is dogshit. She classes up intending to take her Journeyman journey there for great Plague Healer levels.
+
+Recognizing the opprotunity that she has, Hyaso takes care of Ichos and Orasi and begins training them. She's offered the Companion Bond Skill [Bond between Hyaso, Ichos, and Orasi] when the little ones make their L40 classups. It offers her fluent voices and an improved memory at the cost of territoriality; offers both birds improved intelligence and long-term planning at the cost of "deliberateness", and gives Ichos full language facility of the whole bond and Orasi proficiency at deception. Post-bond, the birds start to be more deliberate with their Skills, reshaping the haphazard lists they had before. They can be found in their own documents.
+
+L200/200:
+- [Bond between Hyaso, Ichos, and Orasi] // swapped out [Nurturing] for this
+- [Curiosity]
+- [Secrets]
+- [Lying]
+- [Mental Manuscripts]
+- ~~[Steady Hands]~~ Failed to merge, and the extra Dex isn't nessecary with the higher base stats anymore.
+- [Trigger]: The well-known Mage metamagic, as a Healer. Trying to merge with [Anchor-cast].
+- [Anchor-cast]: Metamagic, dump mana into a Skill that you leave behind to run until it runs dry. Steep efficiency penalty and exponential mana leakage, both decreasing per level.
+- [Aura Control]: Compress or expand the range of an Aura, scaling the mana cost (passive or active) with the volume.
+[Apprentice Plague Healer - Dark]
+- [Dark Affinity]
+- [Quiet Care]
+- [Medical Study]
+- [Sanitary Aura]
+- [Apprentice's Insight]
+- [Destroy Parasites]: Consumed [Fungal Removal]	// These three won't merge at this level becuase "Cleanse all infections everywhere" is too beefy for the class. 
+- [Purge Bacteria]						            // ([Apprentice's Insight] is using too much of the class power, and the theme is much more diagnostic than remedial.)
+- [Antiviral]: Attacks viruses, gained at 0o140. 		//  
+[Apprentice Pharmacist - Wood]
+//Worth noting that [Brewing] works with cross-class Skills, meaning custom anti-X meds are already a thing.
+- [Wood Affinity]
+- [(Al)chemical Insights]: (merged from [Chemistry] and [Alchemical Knowledge]) Examine a substance and derive its properties, magical or physical. When used on a purely-chemical concoction you created, derive a Skill that mimicks the effects.
+- [The Perfect Plant]: You know how to raise and care for plants, and how to suit them to the recipient. This Skill allows you to pick and sculpt a plant perfectly for a chosen person and/or task.
+- [Brewing]: The Skill that turns a chemical base into a true potion. Based on the chemical effects of the substance and the Skill you are infusing, grants the result a lasting effect.
+- [Urge To Flourish]: Multiple-evolution of [Encourage Growth]; Can be used on plants or animals and offers significant control over the growth process; useful to close wounds and regenerate tissue; has eaten [Coagulate] (from Insights)
+- [Alter Hormones]: Merge of several more specific skills from Insights; allows for affecting nearly any hormone in animals or plants, with lingering effects.
+- [Leach Toxin]: Merge of several specific Skills from Insights. Draw assorted toxic substances into a storage medium which renders them inert.
+- [Distill]: Remove chosen impurities from a substance magically, concentrating the effects of what remains. Taken right before class-up; slot was left open for merging Skills from [(Al)chemical Insights] most of the way
+
+-------------------------------
+This is the classup where Hyaso gets to first lay eyes on the Miasma class she will eventually take at 0o400; while it's available in a very minimal form here, it's both (a) weak and (b) almost as forbidden as it will later be. The classup for the Dark class includes a whole bevvy of different advanced elements:
+- Void : doubling down on the annihilation aspects of the class, sacrificing the Thinker portions and gaining surgeon options for removing cancers, shrapnel, etc. 
+- Celestial : Go full generalist. The stats aren't great (better than they might have otherwise been given Mentorman), the Skill potency is bad, but the sheer breadth of the class is impressive. It promises an answer to every problem, but ofc there's only room for 7 at a time.
+- Miasma : Double down hard on the Plague aspects of the class. Take the fight to disease itself. Includes excellent Thinker aspects dedicated solely to pathology; excellent at fighting off a *whole plague*, much less good at curing *one guy*, and completely loses the toxicology, nursing, and chance for surgery options.
+- Ice : The weakest option; this is a triage specialist owing to her work as an assistant. Designed to "preserve", efficiently preventing death by gruesome injury and Thinking about prioritization. Class quality is nuked twice, once by the hard sidegrade and again by the decisiveness flaw.
+- Pyronox : Successor based on the [Anchor-cast] thing; all about enchanting cleansing flames onto things and into places that will persist log after she leaves. Second-best quality after Miasma, and the one she's got an eye on at this point in time. 
+- Decay: There *is* a Decay healer class on offer but it's wildly off base from the current class, using the element as "progression" to starve unwanted biologicals and enhance regeneration on whole organisms.
+- NOT Spatial, Gravity
+There's also the main-line advancement; an [Apprentice] becomes a [Journeyman] in time. Lose the "aid a master" stuff, gain the "wander to where needed" stuff, keep the core class intact but make it better. She takes the mainline advancement, since she's headed towards the journey anyway, and notes the achievements required for the other upgrades. She'll work on improving them so she can take one at 0o400.
+
+On the Wood end, Hyaso is using the *shit* out of her "gather Skills to fold together" perk, but exclusively to apply them to her potions - she almost never uses the actual Skills directly. And she's essentially just using the "chemistry" portion of the Class to pick up new tricks. 
+- Wood: mainline advancement based on "growing into" new Skills, more of the same (brew things -> analyse them -> get mimic Skill -> merge)
+- Sylvan: Locked off because Hyaso hasn't seen a genuine magic plant before; there's a small constellation of Sylvan classes offered, one for each type of Sylvan plant that does anything related to her stuff.
+- Spore: not great right now; this class focuses on creating plants that grow on their own rather than carefully nurturing them. As such, it doesn't offer cool magical solutions to her problems; it's more like "here, make seedpods that grow into Penecillin Apples and hand them out in the market square!" 
+- Verdant: additional mainline advancement (skillups/Butterfly) with a small stat hit
+- Verdant: focus in on [The Perfect Plant], growing flora with magical abilities tailored to a use case. Promises to stretch to fauna later. Loses the desire to gain or merge actual *Skills* in favor of a Dabble-like "omniskill" that has dogshit efficiency but can "store" studied effects to channel
+- Decay: There's a Decay merge between both Classes that's almost offered in this slot, but it's (a) locked because the classes aren't used together tightly enough, and (b) terrible (loses a *bunch* of the tricks from each option, focusing on growing fungi that emenate "starve bacteria" auras). 
+- Forest: hard sidegrade that loses the Healer tag of the class, opting to go full into the learning/mimickry part. Learn new Skills and skills from things you witness, and even steal some of their properties to imbue into yourself. 
+- Just for shiggles, a Mirror hard-side-grade about actually copying things instead of just learning/adapting - Hyaso seeks it out specifically so she can compare to the above Forest class. Quality is nuked, but it's a good comparison
+- Poison: advancement focused on mimicking the actual chemicals; tethered closer to what chemistry can do, loses growing things, but much better at this trick. Highest Quality, barely edging out mainline.
+- NOT Ash, Fossil
+
+L201/L201: 
+//The Apprentice -> Journeyman classup is done back-to-back in both classes
+- [Bond between Hyaso, Ichos, and Orasi]
+- [Curiosity]
+- [Secrets]
+- [Lying]
+- []x4
+[Journeyman Plague Healer - Dark]
+- [Dark Affinity]
+- ~~[Quiet Care]~~ You aren't an apprentice anymore, carefully out of the way isn't where you need to be.
+- [Where I Am Needed]: Successor Skill to [Quiet Care].
+- [Medical Knowledge]: Merged from [Medical Study] and [Mental Manuscripts] 
+- [Sanitary Aura]: has eaten [Aura Control]
+- [Journeyman's Insight]: Direct upgrade of [Apprentice's Insight]
+- [Annihilate Infections]: Merged from [Destroy Parasites], [Purge Bacteria], [Antiviral]
+- ~~[Antivenom]: Purge large, organic poisons (like venoms) from the target. (Evolves to other poisons quickly.)~~ (not gained at classup, but gained through training immediately after)
+- [Lingering Purity]: When your Skills cleanse something, a trace of their power lingers and continues to maintain the cleansed state as long as its mana lasts. Increases base Skill costs by a (configurable) fraction related to amount of cleanse mana (with inefficiency per level)
+[Journeyman Floral Pharmacist - Verdant]
+// Loses the Chemistry portion (in terms of physically brewing) for pure Skill-imbuement (which *can* create some chemicals)
+- [Verdant Affinity]
+- [Nurture Magic]: Applied to a single plant over the course of its (accelerated and guided) life, it releases a magical effect when (/while) it blooms. (successor to [The Perfect Plant], [Brewing], [Trigger], and [Anchor-cast]; class keystone Skill.)
+- [Manifold Flowers]: You remember every flower you have seen or made. Literal memory benefits, but as a side effect of the function of being an "Image library" of magical effects to use with [Nurture Magic]. Partial successor to [(Al)chemical Insights]
+// In the vein of [Dabble], this is an inefficient Skill with a large number of uses. Unlike [Dabble], this has to be channeled through another Skill, and has to have studied the effect before.  
+- [Bioalchemical Perception]: Understand the interplay of magic and chemistry within a subject, be it animal or plant, and see the ways it can be impacted. (Successor to the other half of [(Al)chemical Insights])
+- [Rush Bloom]: Cause a plant to bloom immediately, at great cost to both your own mana and the plant's health. Triggers [Nurture Magic] if applicable.
+- [Shelter Flora]: Keep plants alive against the elements and disruptions of a life on the move. Active skill with a days-long duration.
+- [Flourish]: Increased mana regeneration scaling with the amount of greenery in your surroundings. Maximum regen increases with level.
+- []
+------------------------------
+In the newly conquered territory, Hyaso encounters significant unrest including her first (and second etc) exposures to real violence. She starts keeping dedicated survival plants on her person after almost bleeding out and having to use hand-bandages instead of magic to heal herself. (Shrapnel from a bomb?) The existing healing infrastructure is in ruins (conscripted healers getting assassinated puts a huge dent in healer quantity) and the incoming healing infrastructure is very minimal due to tension from both sides. Multiple Harpy dissidents are taking Forbidden second classes, causing several little plague-wildfires that wipe out small populations wholesale before getting their entire area scorched. [Plague Healer] is leveling like *mad* from all this. 
+
+She's carefully trained in some poison healing into her class now that it's a much more common and acute problem - until now she was using potions of [Leach Toxin] for it, but now she needs to pop [Rush Bloom] if she wants to do that and it's just not broadly economical. She starts with the venom of vipers and insects, knowing it's the lowest-Control requirement for toxin deletion - I think she might actually prep some [Leach Toxin] buds and go out looking for likely venomous creatures. (This would be before she even arrives.) She rapidly evolves it to handle further toxins, progressing to smaller organic molecules and then advancing it to [Antitoxin] on one of her moderate upgrade points (0o240 because she's getting the [Search Every Shadow] Skill at an achievement and not a milestone). She then gets the merge between the toxin Skill and the infection Skill at 0o300 for her one major milestone. Her other moderate milestone (0o340) offers something she doen't want to spend the room to take. Maybe a scalpel Skill, or something for cancers.
+
+The tension and stress of operating in these dangerous conditions and not always succeeding takes a toll on Hyaso. Rather than trying to optimize a General Skill layout for her upcoming classup, she ends up taking Skills better suited to actually functioning in the environment she finds herself in - [Vigilant] to notice danger, and [Flee] to get out of it. [Equanamity] because girl is *not* having a good time. [Eavesdropping] because it's the best of the sensory/prying Skills she was offered and she has an inkling from her classups that her System likes things like that. She's had her nose rubbed very firmly in the downsides of her mental *thing*, barely surviving an attack thanks to the aid of another. Despite her best efforts, though, she fails to get a Skill along the lines of [Decisive] - she can get Skills to think faster, but not Skills to *decide* faster. 
+
+Looking at the actual bullshit that's going on around here pushes her decision from the Pyronox class she had been looking at firmly into the Miasma class. In preparation (because she always prepares), she picks up contacts for her eyes on the black market. These are Verdant contacts because she can actually demo a Verdant Healer class. 
+
+L400/303:
+// [Plague Healer] got loads more Xp than [Floral Pharmacist] due to the fucking Plagues
+- [Bond between Hyaso, Ichos, and Orasi]
+- [Curiosity]
+- [Secrets]
+- [Lying]
+- [Eavesdropping]: Keener hearing and a better ear for conversations. 
+- [Equanamity]: You've always been stoic. Now, be unflappable in the face of the worst the world can conjure.
+- [Vigilant]: The world is a dengerous place these days. You need to keep on your toes. Increased attention to signs of danger.
+- [Flee]: When the going gets tough, get going.
+[Journeyman Plague Healer - Dark]
+- [Dark Affinity]
+- [Where I Am Needed]: A keen sense for when and where a task suited to you might be. Being in the right place at the right time takes skill and effort. 
+- [Medical Knowledge]: You have learned at the foot of two masters, and read the Manuscripts front to back and back to front. Recall and apply the knowledge you have spent so long accumulating. 
+- [Sanitary Aura]: Passively active with a controllable radius. Your surroundings are as clean as an operating ward, even in the middle of the woods.
+- [Journeyman's Insight]
+- [Comprehensive Cleanse]: Merged from [Anihilate Infection] and [Antitoxin](advanced [Antivenom]) at 0o300. No longer requires knife-narrow targeting. Still doesn't hit cancers or shrapnel. Still touch range.
+- [Search Every Shadow]: Your healing Skills ([Sanitary Aura] and [Comprehensive Cleanse]) are acute and stubborn, digging into every shadow and corner to root out that which would hide from them. They directly fight Skills that would try to hide an effect from them.
+// this ^ needs verbiage/mechanical cleanup.
+- [Lingering Purity]
+[Journeyman Floral Pharmacist - Verdant]
+- [Verdant Affinity]
+- [Nurture Magic]
+- [Manifold Flowers]
+- [Bioalchemical Perception]
+- [Rush Bloom]
+- [Flourish]
+- [Perennial]: Your enchanted flowers retain their effects dramatically longer, and the plant can survive after the blooms die and eventually bloom again.
+- [Shelter Flora]: She's got to drop either this one or [Perennial] to take [Sub Rosa], once that actually comes up. 
+------------------------------
+This is the classup where Hyaso actually takes the Miasma class she spotted in the last classup. She's not inspecting the other classes in a shopping-around manner, but she *is* combing through what the System can tell her for little hints. She gets confirmation that there are all three mass-murder elements in play from multiple sources, but she already knew that. Maybe she gets confirmation that one such person is close to her? Also, the first classup where she doesn't merge a single general Skill.
+
+L401/303:
+- [Bond between Hyaso, Ichos, and Orasi]
+- [Curiosity]
+- [Secrets]
+- [Lying]
+- [Eavesdropping]
+- [Equanamity]
+- [Vigilant]
+- [Flee]
+[Plague on Plagues - Miasma]
+// Sacrifices all that poison-handling she carefully worked on, and any shot on ever getting cancer or surgery, and the instant-cleanse factor of Dark. Instead, it creates contagious microorganisms that attack specific other microorganisms. 
+- [Miasma Affinity]
+- [Patient Zero]: Fashion the agent you imagine within your body. Allows for the creation of actual infectious agents which can then be transmitted however possible.
+- [Pathologic Savant]: Successor to [Journeyman's Insight], but specialized: it loses a lot of the generic "give me that man's PIN number" power, but gains a staggering potency with infectious agents. 
+- [Pathogenic Visualization]: Magically contain an entire pathogen in mind when touching it, akin to the [Elvenoid Visualization] Skill. Combos well with [Pathologic Savant].
+- [Medical Knowledge]: slightly focused but not transformed.
+- [Kill Switch]: Trigger one of your creations to collapse in a chain reaction.
+- []
+- []
+[Journeyman Floral Pharmacist - Verdant]
+- [Verdant Affinity]
+- [Nurture Magic]
+- [Manifold Flowers]
+- [Bioalchemical Perception]
+- [Rush Bloom]
+- [Flourish]
+- [Perennial]: Your enchanted flowers retain their effects dramatically longer, and the plant can survive after the blooms die and eventually bloom again.
+- [Shelter Flora]: She's got to drop either this one or [Perennial] to take [Sub Rosa], once that actually comes up. 
+------------------------------
+Unfortunately, while she keeps the [Healer] tag, her microbes are still foreign microbes, so they get opposed by all the Skills that do that (such as other [Healers]). Additionally, she can't tell anyone she's Miasma classed, so she has to primarily use the Verdant plants to do on-the-spot healing. (And her deceptive Skills are getting an absolute *workout*, in tandem with her Verdant class, encouraging the [Sub Rosa] merge). The Miasma class is initially not terribly effective on a local scale: The pathogens she creates with L1 [Patient Zero] are no match for the ones at large. However, they are affecting large areas (more once she starts to work on bypassing quarantines, which will be a fun push-and-pull. "I see this vulnerability that I can use, but my enemies can too.") And they are attempting *exactly* what the class wants to do (crushing whole infections) in very high-stakes environments, meaning the class levels incredibly rapidly. Hyaso is juggling specific counter-plagues for every identified Miasma and Spore strain out there. She's trying to keep this subtle (in the sense of not telling anyone) because the govt will try to kill her for being Miasma and the rebels will try to kill her for getting in their way. She's mostly successful, but she's still known as a potent Healer so she keeps on guard for poison and assassins. She gets offered [Sub Rosa] at either 340 or a particularly impactful near miss.
+
+L630/400:
+- [Bond between Hyaso, Ichos, and Orasi]
+- [Curiosity]
+- [Eavesdropping]
+- [Equanamity]
+- [Vigilant]
+- [Flee]
+- [Persistent Casting]: She didn't need this as an Apprentice, and as a Journeyman it was partially covered by [Lingering Purity]. She could have used it for Verdant for a good while now, but she's *definitely* taking it now that [Sub Rosa] is freeing some general slots. This is mainly getting used for [Nurture Magic]
+- [Unflagging]: Nowhere is safe to rest your head; so don't rest. There's more work to do, anyway. Reduced need for sleep and reduced impact of fatigue.
+[Plague on Plagues - Miasma]
+- [Miasma Affinity]
+- [Patient Zero]
+- [Pathologic Savant] - This was originally useful for spotting, studying, and understanding other people's pathogens. She's now getting a lot of use out of it for analysing her own creations : use [Patient Zero] to create something, then use [Pathogenic Visualizaton] to inspect it and [Pathologic Savant] to understand what it does and how it does it. Since 90% of her creations have some serious issues, she uses [Kill Switch] to destroy it and try again. 
+- [Pathogenic Visualization]
+- [Medical Knowledge]
+- [Kill Switch]
+- [Image Cache]: Store an image that you create, to recall perfectly in the future. Increased image slots per level. (Mostly used for [Patient Zero], because the image required to *create* a microorganism is vastly more complex than the one required to *target* one, but the Skills aren't linked.) 
+- [Infiltrating Infection]: Your pathogens are "dormant" when not actively fighting/breeding, allowing them to appear innocuous to counter-pathogen Skills.
+[Journeyman Floral Pharmacist - Verdant]
+- [Verdant Affinity]
+- [Nurture Magic]
+- [Manifold Flowers]
+- [Bioalchemical Perception]
+- [Rush Bloom]
+- [Flourish]
+- [Perennial]
+- ~~[Shelter Flora]:~~ Getting some use keeping her plants alive in a ruckus, but ultimately not up to withstanding actual sabatoge and dramatic overkill for normal transport. Dropped for [Sub Rosa] in a hot second; Hyaso is staking her life on her deceptive capabilities and Verdant nature on the daily, she *needs* that.
+- [Sub Rosa]: An affinity for all that transpires beneath the aegis of the Rose. Secrecy and deceit are your stock and trade; let none suspect or fool you.
+-----------------------------
+Hyaso waits a decent while to class up her Verdant class purely because she's increasingly paranoid about safe place to actually *do* so; she needs to find a spot that she can do it safely but she trusts no one to ensure that safety. 
+
